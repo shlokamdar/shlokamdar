@@ -19,8 +19,8 @@
 - **Head of the Research and Tech Club** at Deakin University, GIFT City
 - Background in **cloud engineering** and **full-stack development** (Python, Django, React.js)
 - Prior internship + freelance work building cloud & web products through **Z&S Labs**
-- Published research on **green cloud readiness** — *"Bridging the Green Cloud Readiness Gap"* (JAMRSD, 2026)
-- **Best Female Solver — UNI6CTF 2.0** (Diwali Edition), a 24-hour online CTF, Nov 2026
+- Published research on **green cloud readiness**: *"Bridging the Green Cloud Readiness Gap"* (JAMRSD, 2026)
+- **Best Female Solver, UNI6CTF 2.0** (Diwali Edition), a 24-hour online CTF, Nov 2026
 - Headed toward **cloud security / DevSecOps**
 
 <details>
@@ -41,9 +41,9 @@
 <summary><b>What I'm actively working on</b></summary>
 <br>
 
-- **Capstone @ Hardhat Enterprises** — Co-Junior Team Lead (Design & Development) on **PT-GUI**, a Kali Linux pen-testing GUI (Tauri + React/TypeScript); own CI/CD pipeline for the team
-- Co-organized **EcoCypher** — a university CTF + Shark Tank hackathon (sustainability-themed, custom Next.js/Prisma CTF platform built from scratch)
-- Grinding through CTF challenges across crypto, forensics, reverse engineering, and OSINT — writeups as I go
+- **Capstone @ Hardhat Enterprises**: Co-Junior Team Lead (Design & Development) on **PT-GUI**, a Kali Linux pen-testing GUI (Tauri + React/TypeScript); own CI/CD pipeline for the team
+- Co-organized **EcoCypher**, a university CTF + Shark Tank hackathon (sustainability-themed, custom Next.js/Prisma CTF platform built from scratch)
+- Grinding through CTF challenges across crypto, forensics, reverse engineering, and OSINT, writeups as I go
 
 </details>
 
@@ -51,9 +51,18 @@
 
 ### GitHub Stats
 
+<!--
+  The shared github-readme-stats.vercel.app instance is overloaded and frequently
+  times out for everyone, not just you. Fix: deploy your own free copy.
+    1. Go to https://github.com/anuraghazra/github-readme-stats
+    2. Click the "Deploy on Vercel" button in that repo's README
+    3. Once deployed, copy your new Vercel domain
+    4. Replace "github-readme-stats.vercel.app" below with your own domain
+  Your own instance only serves your requests, so it won't hit this limit.
+-->
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=shlokamdar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=shlokamdar&show_icons=true&theme=tokyonight&hide_border=true" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shlokamdar&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
@@ -81,6 +90,6 @@
 
 <div align="center">
 
-**Let's talk cloud security, CTFs, or sustainable tech** — check out my [portfolio](https://shlokamdar.in)
+**Let's talk cloud security, CTFs, or sustainable tech.** Check out my [portfolio](https://shlokamdar.in)
 
 </div>
