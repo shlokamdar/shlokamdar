@@ -57,6 +57,6 @@ My favourite design question is how to give someone just enough of a clue for th
 <div align="center">
 
 Have a favourite CTF challenge or a deployment story that still makes you laugh?
-I’d love to hear it. [Visit my portfolio ↗](https://shlokamdar.in)
+I’d love to hear it. [Visit my portfolio ↗](https://shlokamdar.vercel.app)
 
 </div>
